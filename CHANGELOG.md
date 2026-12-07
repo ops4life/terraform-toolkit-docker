@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.123.0 (2026-12-07)
+
+* feat: Update tool versions (#107) ([34aedee](https://github.com/ops4life/terraform-toolkit-docker/commit/34aedee)), closes [#107](https://github.com/ops4life/terraform-toolkit-docker/issues/107)
+* chore(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 (#103) ([9007c19](https://github.com/ops4life/terraform-toolkit-docker/commit/9007c19)), closes [#103](https://github.com/ops4life/terraform-toolkit-docker/issues/103)
+* chore(deps): bump github/codeql-action from 4.39.3 to 4.39.4 (#104) ([e92bd91](https://github.com/ops4life/terraform-toolkit-docker/commit/e92bd91)), closes [#104](https://github.com/ops4life/terraform-toolkit-docker/issues/104)
+* chore(deps): bump github/codeql-action from 4.39.4 to 4.39.5 (#106) ([68c1e8b](https://github.com/ops4life/terraform-toolkit-docker/commit/68c1e8b)), closes [#106](https://github.com/ops4life/terraform-toolkit-docker/issues/106)
+
 ## 1.122.0 (2026-11-26)
 
 * feat: Update tool versions (#105) ([eee111b](https://github.com/ops4life/terraform-toolkit-docker/commit/eee111b)), closes [#105](https://github.com/ops4life/terraform-toolkit-docker/issues/105)
