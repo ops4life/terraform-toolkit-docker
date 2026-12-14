@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.124.0 (2026-12-14)
+
+* feat: Update tool versions (#108) ([215c278](https://github.com/ops4life/terraform-toolkit-docker/commit/215c278)), closes [#108](https://github.com/ops4life/terraform-toolkit-docker/issues/108)
+
 ## 1.123.0 (2026-12-07)
 
 * feat: Update tool versions (#107) ([34aedee](https://github.com/ops4life/terraform-toolkit-docker/commit/34aedee)), closes [#107](https://github.com/ops4life/terraform-toolkit-docker/issues/107)
